@@ -28,7 +28,8 @@ The following decoposition shows an overview about Layer 1 and Layer 2:
 
 ## Dataflow
 This view shows the FreeRTOS tasks and interrupts and how the interacts with each other
-![device_dataflow](https://user-images.githubusercontent.com/4846634/180508006-eb7dfc6e-db78-40e0-9a70-e9cdcacdad79.png)
+![device_dataflow_v0 2](https://user-images.githubusercontent.com/4846634/180567199-b8718dde-326a-4acc-80ae-ee7b735df5ea.png)
+
 
 
 **Task**
@@ -48,9 +49,8 @@ This view shows the FreeRTOS tasks and interrupts and how the interacts with eac
 
 
 ### Main StateMachine
-> ATTENTION: Not updated since Wifi and Core SM has splitted
+![sm](https://user-images.githubusercontent.com/4846634/180572045-11a21ddc-eb28-4508-bd13-7740c5c7dc86.png)
 
-![device_statemachine](https://user-images.githubusercontent.com/4846634/180508382-b9753006-8180-41f1-b45a-9f7dfe2629f9.png)
 
 ## Rational for architecture
 Espressif provides a IoT framework for ESP32-C3 mcu which allows an easy and efficient development process. It's called 
