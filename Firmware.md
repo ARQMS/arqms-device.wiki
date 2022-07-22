@@ -56,7 +56,7 @@ most used drivers for all ESP32 family devices. Under the hood [FreeRTOS](https:
 reused in Humi Device Firmware.
 
 
-# OTA Update
+# Memory Management
 ## Partition Table
 TBD
 > Device contains two OTA memory sections, when firmware downloads bin into inactive section and make it bootable. 
@@ -64,7 +64,12 @@ TBD
 > 
 > Partitions are configured in `partitions.csv`
 
-
+## Device Configuration Layout
+TBD
+- SerialNumber
+- Sensor acquisition interval
+- Wifi Configuration (SSID, Passphrase, Channel etc)
+- ?
 
 # Workflows
 ## First Use
@@ -77,8 +82,54 @@ As start condition:
 ## Publish Data
 TBD
 
-## Update
-TBD - See also ![OTA-Update]("#ota-update")
+## OTA Update
 > **Security Feature:** 
 > Only downloads firmware when HTTPS certificate is valid. The certificate is flahsed onto device memory and can not changed over ota!
 
+# Cloud MQTT Protocol
+## Topics
+**/devices/\<_SerialNumber_\>/status**
+| Field                        | Unit                        | Remarks                     |
+|------------------------------|-----------------------------|-----------------------------|
+| BatteryLevel                 | [%]                         | float 0..100                |
+| ConnectivityStrength         | [%]                         | float 0..100                |
+
+
+**/devices/\<_SerialNumber_\>/room/humidity**
+| Field                        | Unit                        | Remarks                     |
+|------------------------------|-----------------------------|-----------------------------|
+| RelativeHumidity             | [%]                         | float 0..100                |
+
+
+**/devices/\<_SerialNumber_\>/room/pressure**
+| Field                        | Unit                        | Remarks                     |
+|------------------------------|-----------------------------|-----------------------------|
+| Pressure                     | [hPa]                       | float                       |
+
+
+**/devices/\<_SerialNumber_\>/room/temperature**
+| Field                        | Unit                        | Remarks                     |
+|------------------------------|-----------------------------|-----------------------------|
+| temperature                  | [°C]                        | float                       |
+
+
+**/devices/\<_SerialNumber_\>/room/voc**
+| Field                        | Unit                        | Remarks                     |
+|------------------------------|-----------------------------|-----------------------------|
+| TBD                          |                             |                             |
+
+
+**/devices/\<_SerialNumber_\>/room/co2**
+| Field                        | Unit                        | Remarks                     |
+|------------------------------|-----------------------------|-----------------------------|
+| TBD                          |                             |                             |
+
+**/devices/\<_SerialNumber_\>/config**
+| Field                        | Unit                        | Remarks                     |
+|------------------------------|-----------------------------|-----------------------------|
+| Role                         | char[32]                    | Role name is used for different update states. eg a role can be DEVELOPMENT, PRODUCTION, BETA etc |
+
+**/devices/\<_Role_\>/updates**
+| Field                        | Unit                        | Remarks                     |
+|------------------------------|-----------------------------|-----------------------------|
+| DownloadURI                  | char[255]                   |                             |
