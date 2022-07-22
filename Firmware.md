@@ -37,12 +37,15 @@ This view shows the FreeRTOS tasks and interrupts and how the interacts with eac
 | MeasurementFilter                 | The measurement filter receives new measurement values from _MeasSensor_ and receives DevicesInfo from _Control_. The measurement data will be filterd (eg moving average filter) and notifies all subscribers |
 | MeasSensor | The _MeasSensor_ receives a snapshot signal that starts reading out all sensor data. The data is passed on to the _MeasurementFilter_ as soon as possible. |
 | GuiUpdater | This tasks is updates the ui components like wifi indicator and air quality indicator if needed. It is called each 20ms to support led animation  |
-| CloudLink | The _CloudLink_ task is responsible for all WiFi communication. (1) When connection is lost, a notification is send to _Control_ |
-|Control | The _Control_ task manages the [Main StateMachine](#main-statemachine). This includes following responsibilities: (1) Startup, Standby and Running, (2) Read/Write data from persistency, (3) Control BootUp and Shutdown, (4) [OTA](#ota-update) Software update |
+| CloudLink | The _CloudLink_ task is responsible for all WiFi communication. <ul><li>When connection is lost, a notification is send to _Control_</li></ul> |
+|Control | The _Control_ task manages the [Main StateMachine](#main-statemachine). This includes following responsibilities: <ul><li>Startup, Standby and Running</li><li>Read/Write data from persistency</li><li>Control BootUp and Shutdown</li><li>[OTA](#ota-update) Software update</li></ul> |
 | PowerMgmt | This task is responsible for battery management. It sends battery status periodically to _Control_ task |
 
 **Queue**
-> TBD
+| Queue Name | Size | Description |
+|--------------------|----------|----------------------------------------------------------|
+|Measurement|10| ToDo |
+
 
 ### Main StateMachine
 > ATTENTION: Not updated since Wifi and Core SM has splitted
