@@ -7,7 +7,7 @@ HumiDevice is a IoT device, so any human interfaces are very simple
 
 | No  | Description                 |
 |-----|-----------------------------|
-| 1   | Shows the WiFi quality. <ul><li>Blue constant: search for WiFi connection</li><li>Yellow blinking: send data</li><li>Red blinking: connection failed</li><li>None: Device in sleep state </li></ul> |
+| 1   | Shows the WiFi quality. <ul><li>Blue blinking 500ms: search for WiFi connection</li><li>Yellow blinking 50ms: send data</li><li>Red blinking 500ms: connection failed</li><li>None: Device in sleep state </li></ul> |
 | 2   | Shows the air quality when usr butten is pressed (3) <ul><li>Good: Good humidity quality, no airing required</li><li>Moderate: Air quality is going worst, airing is required in future</li><li>Poor: Airing is highly recommended, mould can form</li></ul> |
 | 3   | Usr Button, shows the air quality |
 | 4   | USB-C connector to charge device or debugging/flashing|
