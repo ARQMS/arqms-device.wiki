@@ -24,11 +24,13 @@ The following decoposition shows an overview about Layer 1 and Layer 2:
 | Receiver              | This unit receives the events from wifi |
 | Persistency           | This unit reads and writes to EEPROM |
 | CoreSM                | This unit controls the device including boot and shutdown event |
+
+
 | BME680SM              | This unit is responsible for reading and calibrating BME680 sensor |
 
 ## Dataflow
 This view shows the FreeRTOS tasks and interrupts and how the interacts with each other
-![device_dataflow_v0 2](https://user-images.githubusercontent.com/4846634/180567199-b8718dde-326a-4acc-80ae-ee7b735df5ea.png)
+![Concept](https://user-images.githubusercontent.com/4846634/181116967-246a2ee5-b239-484f-835d-a630a4000d7d.png)
 
 
 
