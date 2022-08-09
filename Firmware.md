@@ -1,7 +1,8 @@
 # Architecture 
 ## Decomposition
 The following decoposition shows an overview about Layer 1 and Layer 2:
-![device_decomposition](https://user-images.githubusercontent.com/4846634/180507774-c3800ad8-9162-4823-9656-a1c83dd41811.png)
+![decomposition](https://user-images.githubusercontent.com/4846634/183588728-d1e5a885-8913-4db4-9242-f9f3beca359d.png)
+
 
 
 **Software Items**
@@ -19,13 +20,11 @@ The following decoposition shows an overview about Layer 1 and Layer 2:
 | MeasurementFilter                 | This unit filters the measurements |
 | GuiUpdater                   | This unit updates all user interface components |
 | PowerMgmt                | This unit manages the power supply and battery state |
-| WiFiSM                | This unit uses a state machine to control wifi component |
-| Sender                | This unit publishes all events to cloud |
-| Receiver              | This unit receives the events from wifi |
+| WiFi                  | This unit uses a internal state machine to control wifi component and services |
+| ConfigurationService | This unit provides a configuration service to change settings without any cloud connection |
+| MqttService          | This unit receives and sends mqtt messages to cloud. See also [MQTT Protocol](#topics) |
 | Persistency           | This unit reads and writes to EEPROM |
 | CoreSM                | This unit controls the device including boot and shutdown event |
-
-
 | BME680SM              | This unit is responsible for reading and calibrating BME680 sensor |
 
 ## Dataflow
@@ -52,6 +51,10 @@ This view shows the FreeRTOS tasks and interrupts and how the interacts with eac
 
 ### Main StateMachine
 ![sm](https://user-images.githubusercontent.com/4846634/180572045-11a21ddc-eb28-4508-bd13-7740c5c7dc86.png)
+
+### Wifi StateMachine
+![wifi_sm](https://user-images.githubusercontent.com/4846634/183588445-e8df7b51-c682-4738-858c-b92d66a31667.png)
+
 
 
 ## Rational for architecture
