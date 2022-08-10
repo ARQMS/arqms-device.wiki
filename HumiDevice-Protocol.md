@@ -1,4 +1,3 @@
-# MQTT HumiDevice Protocol
 ## Topics
 **/devices/\<_SerialNumber_\>/status**
 | Field                        | Unit                        | Remarks                     |
