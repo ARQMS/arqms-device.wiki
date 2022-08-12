@@ -25,7 +25,8 @@ The following decoposition shows an overview about Layer 1 and Layer 2:
 | MqttService          | This unit receives and sends mqtt messages to cloud. See also [MQTT Protocol](#topics) |
 | Persistency           | This unit reads and writes to EEPROM |
 | CoreSM                | This unit controls the device including boot and shutdown event |
-| BME680SM              | This unit is responsible for reading and calibrating BME680 sensor |
+| BME680SM              | This unit is responsible for reading and calibrating [BME680 sensor](https://github.com/ARQMS/arqms-device/files/9315130/bst-bme680-ds001.pdf)
+ |
 
 ## Dataflow
 This view shows the FreeRTOS tasks and interrupts and how the interacts with each other
