@@ -61,6 +61,8 @@ Espressif provides a IoT framework for ESP32-C3 mcu which allows an easy and eff
 most used drivers for all ESP32 family devices. Under the hood [FreeRTOS](https://freertos.org/) is used and can be also 
 reused in Humi Device Firmware.
 
+# Workflows
+[Workflows](https://github.com/ARQMS/arqms-device/wiki/Workflows)
 
 # Memory Management
 [Memory Management](https://github.com/ARQMS/arqms-device/wiki/Memory-Management)
