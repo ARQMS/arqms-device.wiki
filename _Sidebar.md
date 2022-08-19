@@ -1,5 +1,6 @@
 * [Home](https://github.com/ARQMS/arqms-device/wiki)
 * [Firmware](https://github.com/ARQMS/arqms-device/wiki/Firmware)
   * [HDP](https://github.com/ARQMS/arqms-device/wiki/HumiDevice-Protocol)
+  * [Workflows](https://github.com/ARQMS/arqms-device/wiki/Workflows)
 * [Hardware](https://github.com/ARQMS/arqms-device/wiki/Hardware)
 * [Mechanics](https://github.com/ARQMS/arqms-device/wiki/Mechanics)
