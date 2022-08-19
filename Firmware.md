@@ -79,7 +79,7 @@ To save and load persistent data EEPROM is read/written as Key-Value based appro
 > NVS Encryption is not implemented and therefore all passwords are stored as plain text in EEPROM.
 
 ### Data
-| Key _(1)_ | Type | Descirption | Default _(2)_ |
+| Key _(1)_ | Type | Description | Default _(2)_ |
 |--|--|--|--|
 |version | uint8_t | The layout version which is stored to EEPROM | LATEST_VERSION |
 |wifi.ssid| char8_t[32] | The SSID which is used to connect to Wi-Fi. If it's empty, device starts in service mode | _empty_ |
@@ -89,8 +89,9 @@ To save and load persistent data EEPROM is read/written as Key-Value based appro
 |dev.room | char8_t[32] | The room in which devices records data | Office |
 |dev.interval  | int32_t | The interval in minutes which is used to send data periodically to cloud | 15 |
 
-  1. Key name can not be longer than NVS_KEY_NAME_MAX_SIZE-1=15
-  2. Default values can be changed by [SDK project configuration](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/kconfig.html)
+1. Key name can not be longer than NVS_KEY_NAME_MAX_SIZE-1=15
+    1. char8_t types must be Null-Terminated
+2. Default values can be changed by [SDK project configuration](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/kconfig.html)
 
 # Workflows
 ## First Use
