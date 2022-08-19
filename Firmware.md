@@ -34,27 +34,25 @@ This view shows the FreeRTOS tasks and interrupts and how the interacts with eac
 
 
 **Task**
-| Element                        | Description |
-|------------------------------|----------------------------------------------------------|
-| MeasurementFilter                 | The measurement filter receives new measurement values from _MeasSensor_ and receives DevicesInfo from _Control_. The measurement data will be filterd (eg moving average filter) and notifies all subscribers |
-| MeasSensor | The _MeasSensor_ receives a snapshot signal that starts reading out all sensor data. The data is passed on to the _MeasurementFilter_ as soon as possible. |
-| GuiUpdater | This tasks is updates the ui components like wifi indicator and air quality indicator if needed. It is called each 20ms to support led animation  |
-| CloudLink | The _CloudLink_ task is responsible for all WiFi communication. <ul><li>When connection is lost, a notification is send to _Control_</li></ul> |
-|Control | The _Control_ task manages the [Main StateMachine](#main-statemachine). This includes following responsibilities: <ul><li>Startup, Standby and Running</li><li>Read/Write data from persistency</li><li>Control BootUp and Shutdown</li><li>[OTA](#ota-update) Software update</li></ul> |
-| PowerMgmt | This task is responsible for battery management. It sends battery status periodically to _Control_ task |
-
-**Queue**
-| Queue Name | Size | Description |
-|--------------------|----------|----------------------------------------------------------|
-|Measurement|10| ToDo |
+| Element                        | Description | Queue Info  |
+|------------------------------|----------------------------------------------------------| --|
+| MeasurementFilter                 | The measurement filter receives new measurement values from _MeasSensor_ and receives DevicesInfo from _Control_. The measurement data will be filterd (eg moving average filter) and notifies all subscribers | <ul><li>Event Buffer Size: **TBD**</li><li>Event Size: **TBD**</li></ul> |
+| MeasSensor | The _MeasSensor_ receives a snapshot signal that starts reading out all sensor data. The data is passed on to the _MeasurementFilter_ as soon as possible. | <ul><li>Event Buffer Size: **TBD**</li><li>Event Size: **TBD**</li></ul> |
+| GuiUpdater | This tasks is updates the ui components like wifi indicator and air quality indicator if needed. It is called each 20ms to support led animation  | <ul><li>Event Buffer Size: 10</li><li>Event Size: 16byte</li></ul> |
+| CloudLink | The _CloudLink_ task is responsible for all WiFi communication. <ul><li>When connection is lost, a notification is send to _Control_</li></ul>  | <ul><li>Event Buffer Size: 5</li><li>Event Size: 112byte</li></ul> |
+|Control | The _Control_ task manages the [Main StateMachine](#main-statemachine). This includes following responsibilities: <ul><li>Startup, Standby and Running</li><li>Read/Write data from persistency</li><li>Control BootUp and Shutdown</li><li>[OTA](#ota-update) Software update</li></ul> | <ul><li>Event Buffer Size: 5</li><li>Event Size: 16byte</li></ul> |
+| PowerMgmt | This task is responsible for battery management. It sends battery status periodically to _Control_ task | <ul><li>Event Buffer Size: 1</li><li>Event Size: 4byte</li></ul> |
 
 
 ### Main StateMachine
 ![sm](https://user-images.githubusercontent.com/4846634/180572045-11a21ddc-eb28-4508-bd13-7740c5c7dc86.png)
 
+> **TBD** StateMachine Description
+
 ### Wifi StateMachine
 ![wifi_sm](https://user-images.githubusercontent.com/4846634/183588445-e8df7b51-c682-4738-858c-b92d66a31667.png)
 
+> **TBD** StateMachine Description
 
 
 ## Rational for architecture
@@ -92,21 +90,6 @@ To save and load persistent data EEPROM is read/written as Key-Value based appro
 1. Key name can not be longer than NVS_KEY_NAME_MAX_SIZE-1=15
     1. char8_t types must be Null-Terminated
 2. Default values can be changed by [SDK project configuration](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/kconfig.html)
-
-# Workflows
-## First Use
-The following sequenz diagram shows the first use - use case. When a Device was never connected by a user to the MQTT broker. 
-As start condition:
-- The device must be in the ServiceMode 
-- The app must be started on any smartphone with a valid logged in user
-![device_first_usage_sequenz](https://user-images.githubusercontent.com/4846634/180508984-3a9113d0-530d-4364-8847-44b37bf09705.png)
-
-## Publish Data
-TBD
-
-## OTA Update
-> **Security Feature:** 
-> Only downloads firmware when HTTPS certificate is valid. The certificate is flahsed onto device memory and can not changed over ota!
 
 # Cloud MQTT Protocol
 [HDP (HumiDevice Protocol)](https://github.com/ARQMS/arqms-device/wiki/HumiDevice-Protocol)
