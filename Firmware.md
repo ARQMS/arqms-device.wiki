@@ -25,8 +25,7 @@ The following decoposition shows an overview about Layer 1 and Layer 2:
 | MqttService          | This unit receives and sends mqtt messages to cloud. See also [MQTT Protocol](#topics) |
 | Persistency           | This unit reads and writes to EEPROM |
 | CoreSM                | This unit controls the device including boot and shutdown event |
-| BME680SM              | This unit is responsible for reading and calibrating [BME680 sensor](https://github.com/ARQMS/arqms-device/files/9315130/bst-bme680-ds001.pdf)
- |
+| BME680SM              | This unit is responsible for reading and calibrating [BME680 sensor](https://github.com/ARQMS/arqms-device/files/9315130/bst-bme680-ds001.pdf)  |
 
 ## Dataflow
 This view shows the FreeRTOS tasks and interrupts and how the interacts with each other
@@ -67,13 +66,14 @@ reused in Humi Device Firmware.
 
 # Memory Management
 ## Partition Table
-TBD
+For HumiDevice a custom partition is used named `cfg`. See [partition.csv](https://github.com/ARQMS/arqms-device/blob/develop/firmware/partitions.csv) for detailed information.
+
+> **TBD**
 > Device contains two OTA memory sections, when firmware downloads bin into inactive section and make it bootable. 
 > After some checks inactive partition is marked as active and device starts from there. For next update vic-a-verse
-> 
-> Partitions are configured in `partitions.csv`
 
-## Device Configuration Layout
+## Persistency Configuration Layout
+TBD Version
 TBD
 - SerialNumber
 - Sensor acquisition interval
