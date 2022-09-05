@@ -12,11 +12,11 @@ The HDP protocol is a JSON based protocol. Each topic represents a JSON object w
 **/devices/\<_SerialNumber_\>/room/info**
 | Field                        | Unit                        | Remarks                     |
 |------------------------------|-----------------------------|-----------------------------|
-| RelativeHumidity             | [%]                         | float 0..100                |
+| Humidity             | [%]                         | float 0..100                |
 | Pressure                     | [hPa]                       | float                       |
-| temperature                  | [°C]                        | float                       |
-| voc                          | TBD                         | TBD                        |
-| co2                          | TBD                         | TBD                        |
+| Temperature                  | [°C]                        | float                       |
+| VOC                          | TBD                         | TBD                        |
+| CO2                          | TBD                         | TBD                        |
 
 **/devices/\<_SerialNumber_\>/config**
 | Field                        | Unit                        | Remarks                     |
