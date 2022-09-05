@@ -1,3 +1,6 @@
+The HDP protocol is a JSON based protocol. Each topic represents a JSON object with given attributes
+
+
 ## Topics
 **/devices/\<_SerialNumber_\>/status**
 | Field                        | Unit                        | Remarks                     |
