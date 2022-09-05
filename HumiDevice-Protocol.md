@@ -6,34 +6,14 @@
 | ConnectivityStrength         | [%]                         | float 0..100                |
 
 
-**/devices/\<_SerialNumber_\>/room/humidity**
+**/devices/\<_SerialNumber_\>/room/info**
 | Field                        | Unit                        | Remarks                     |
 |------------------------------|-----------------------------|-----------------------------|
 | RelativeHumidity             | [%]                         | float 0..100                |
-
-
-**/devices/\<_SerialNumber_\>/room/pressure**
-| Field                        | Unit                        | Remarks                     |
-|------------------------------|-----------------------------|-----------------------------|
 | Pressure                     | [hPa]                       | float                       |
-
-
-**/devices/\<_SerialNumber_\>/room/temperature**
-| Field                        | Unit                        | Remarks                     |
-|------------------------------|-----------------------------|-----------------------------|
 | temperature                  | [°C]                        | float                       |
-
-
-**/devices/\<_SerialNumber_\>/room/voc**
-| Field                        | Unit                        | Remarks                     |
-|------------------------------|-----------------------------|-----------------------------|
-| TBD                          |                             |                             |
-
-
-**/devices/\<_SerialNumber_\>/room/co2**
-| Field                        | Unit                        | Remarks                     |
-|------------------------------|-----------------------------|-----------------------------|
-| TBD                          |                             |                             |
+| voc                          | TBD                         | TBD                        |
+| co2                          | TBD                         | TBD                        |
 
 **/devices/\<_SerialNumber_\>/config**
 | Field                        | Unit                        | Remarks                     |
