@@ -15,8 +15,11 @@ The HDP protocol is a JSON based protocol. Each topic represents a JSON object w
 | Humidity             | [%]                         | float 0..100                |
 | Pressure                     | [hPa]                       | float                       |
 | Temperature                  | [°C]                        | float                       |
-| VOC                          | TBD                         | TBD                        |
-| CO2                          | TBD                         | TBD                        |
+| GasResistance                | Ohm                         | float                       |
+
+>
+> Advanced values like CO2 concentration or VOC2 are calculated on the server.
+>
 
 **/devices/\<_SerialNumber_\>/config**
 | Field                        | Unit                        | Remarks                     |
