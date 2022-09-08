@@ -1,4 +1,4 @@
-> **NOTE:** The Air Quality Index (AQI) is calculated with custom algorithm which uses temperature and humidity. In future, a more complex formula will be 
+> **NOTE:** In future, a more complex formula will be 
 > used which is calcualted with [BOSCH BSEC](https://www.bosch-sensortec.com/software-tools/software/bsec/) Software and includes
 > CO2 concentration and other advanced values.
 
@@ -9,7 +9,7 @@ The AQI represents a value between 0 (POOR) and 1 (GOOD). The HumiDevice support
 * POOR
 
 
-In version **0.1** the following formula is used. It has no science background is and implemented as simple show case:
+In version **0.1** the Air Quality Index (AQI) is calculated with custom algorithm which uses temperature and humidity. It has no scientific background and is implemented as a simple showcase:
 
 $$
 \text{aqi}(\vartheta, \varphi) = e^{-\alpha (\sigma - \vartheta)^2 - \beta(\rho - \varphi)^2}
