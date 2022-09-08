@@ -29,7 +29,7 @@ The following decoposition shows an overview about Layer 1 and Layer 2:
 
 ## Dataflow
 This view shows the FreeRTOS tasks and interrupts and how the interacts with each other
-![Concept](https://user-images.githubusercontent.com/4846634/181116967-246a2ee5-b239-484f-835d-a630a4000d7d.png)
+![Concept](https://user-images.githubusercontent.com/4846634/189055864-125de9e5-1af4-4d1b-98be-5288a94b1a32.png)
 
 
 
@@ -45,7 +45,7 @@ This view shows the FreeRTOS tasks and interrupts and how the interacts with eac
 
 
 ### Main StateMachine
-![sm](https://user-images.githubusercontent.com/4846634/180572045-11a21ddc-eb28-4508-bd13-7740c5c7dc86.png)
+![sm](https://user-images.githubusercontent.com/4846634/189056191-8bc6553b-79a3-4d4b-82e5-cfca40f3a59b.png)
 
 > **TBD** StateMachine Description
 
