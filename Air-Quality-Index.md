@@ -20,8 +20,8 @@ $$
 \vartheta &\qquad \text{Temperature} \\
 \varphi &\qquad \text{Humidity}\\
 \alpha, \beta &\qquad \text{Koeffizienten}\\
-\sigma &\qquad \text{Target Temperature}\\
-\rho &\qquad \text{Target Humidity}\\
+\sigma &\qquad \text{Target Temperature} 23°C\\
+\rho &\qquad \text{Target Humidity} 45%\\
 \end{align*}
 $$
 
