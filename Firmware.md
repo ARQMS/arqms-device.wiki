@@ -1,8 +1,7 @@
 # Architecture 
 ## Decomposition
 The following decoposition shows an overview about Layer 1 and Layer 2:
-![decomposition](https://user-images.githubusercontent.com/4846634/183588728-d1e5a885-8913-4db4-9242-f9f3beca359d.png)
-
+![decomposition](https://user-images.githubusercontent.com/4846634/189058330-b165e946-98f8-4f32-a99e-d893fbc79e0c.png)
 
 
 **Software Items**
@@ -39,7 +38,7 @@ This view shows the FreeRTOS tasks and interrupts and how the interacts with eac
 | MeasurementFilter                 | The measurement filter receives new measurement values from _MeasSensor_ and receives DevicesInfo from _Control_. The measurement data will be filterd (eg moving average filter) and notifies all subscribers | <ul><li>Event Buffer Size: 5</li><li>Event Size: 24byte</li></ul> |
 | MeasSensor | The _MeasSensor_ receives a snapshot signal that starts reading out all sensor data. The data is passed on to the _MeasurementFilter_ as soon as possible. | <ul><li>Event Buffer Size: 5</li><li>Event Size: 144byte</li></ul> |
 | GuiUpdater | This tasks is updates the ui components like wifi indicator and air quality indicator if needed. It is called each 20ms to support led animation  | <ul><li>Event Buffer Size: 10</li><li>Event Size: 16byte</li></ul> |
-| CloudLink | The _CloudLink_ task is responsible for all WiFi communication. <ul><li>When connection is lost, a notification is send to _Control_</li></ul>  | <ul><li>Event Buffer Size: 5</li><li>Event Size: 144byte</li></ul> |
+| CloudLink | The _CloudLink_ task is responsible for all WiFi communication. <ul><li>When connection is lost, a notification is send to _Control_</li></ul>  | <ul><li>Event Buffer Size: 10</li><li>Event Size: 144byte</li></ul> |
 |Control | The _Control_ task manages the [Main StateMachine](#main-statemachine). This includes following responsibilities: <ul><li>Startup, Standby and Running</li><li>Read/Write data from persistency</li><li>Control BootUp and Shutdown</li><li>[OTA](#ota-update) Software update</li></ul> | <ul><li>Event Buffer Size: 5</li><li>Event Size: 16byte</li></ul> |
 | PowerMgmt | This task is responsible for battery management. It sends battery status periodically to _Control_ task | <ul><li>Event Buffer Size: 1</li><li>Event Size: 4byte</li></ul> |
 
