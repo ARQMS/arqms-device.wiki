@@ -5,17 +5,18 @@ The HDP protocol is a JSON based protocol. Each topic represents a JSON object w
 **/devices/\<_SerialNumber_\>/status**
 | Field                        | Unit                        | Remarks                     |
 |------------------------------|-----------------------------|-----------------------------|
-| BatteryLevel                 | [%]                         | float 0..100                |
-| ConnectivityStrength         | [%]                         | float 0..100                |
+| BatteryLevel                 | float 0..100 [%]            |                             |
+| ConnectivityStrength         | float 0..100 [%]            |                             |
+| RunningTime                  | uint [s]                    | Time needs for all processes until it goes back to sleep mode |
 
 
 **/devices/\<_SerialNumber_\>/room/info**
 | Field                        | Unit                        | Remarks                     |
 |------------------------------|-----------------------------|-----------------------------|
-| Humidity             | [%]                         | float 0..100                |
-| Pressure                     | [hPa]                       | float                       |
-| Temperature                  | [°C]                        | float                       |
-| GasResistance                | Ohm                         | float                       |
+| Humidity                     | float 0..100 [%]            |                             |
+| Pressure                     | float [hPa]                 |                             |
+| Temperature                  | float [°C]                  |                             |
+| GasResistance                | float [Ohm]                 |                             |
 
 >
 > Advanced values like CO2 concentration or VOC2 are calculated on the server.
@@ -25,6 +26,7 @@ The HDP protocol is a JSON based protocol. Each topic represents a JSON object w
 | Field                        | Unit                        | Remarks                     |
 |------------------------------|-----------------------------|-----------------------------|
 | Role                         | char[32]                    | Role name is used for different update states. eg a role can be DEVELOPMENT, PRODUCTION, BETA etc |
+| Interval                     | [
 
 **/devices/\<_Role_\>/updates**
 | Field                        | Unit                        | Remarks                     |
