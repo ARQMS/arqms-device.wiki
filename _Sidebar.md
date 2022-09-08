@@ -3,5 +3,6 @@
   * [HDP](https://github.com/ARQMS/arqms-device/wiki/HumiDevice-Protocol)
   * [Memory Management](https://github.com/ARQMS/arqms-device/wiki/Memory-Management)
   * [Workflows](https://github.com/ARQMS/arqms-device/wiki/Workflows)
+  * [Air Index](https://github.com/ARQMS/arqms-device/wiki/Air-Quality-Index)
 * [Hardware](https://github.com/ARQMS/arqms-device/wiki/Hardware)
 * [Mechanics](https://github.com/ARQMS/arqms-device/wiki/Mechanics)
