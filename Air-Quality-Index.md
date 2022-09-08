@@ -12,7 +12,7 @@ The AQI represents a value between 0 (POOR) and 1 (GOOD). The HumiDevice support
 In version **0.1** the following formula is used. It has no science background is and implemented as simple show case:
 
 $$
-\text{aqi}(\vartheta, \varphi) = e^{-\alpha ((\sigma - \vartheta)^2 - \beta((\rho - \varphi)^2)}
+\text{aqi}(\vartheta, \varphi) = e^{-\alpha (\sigma - \vartheta)^2 - \beta(\rho - \varphi)^2}
 $$
 
 $$ 
