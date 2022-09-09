@@ -32,3 +32,4 @@ The HDP protocol is a JSON based protocol. Each topic represents a JSON object w
 | Field                        | Unit                        | Remarks                     |
 |------------------------------|-----------------------------|-----------------------------|
 | DownloadURI                  | char[255]                   |                             |
+| Version                      | int                         |                             |
