@@ -25,7 +25,7 @@ The HDP protocol is a JSON based protocol. Each topic represents a JSON object w
 **/devices/\<_SerialNumber_\>/config**
 | Field                        | Unit                        | Remarks                     |
 |------------------------------|-----------------------------|-----------------------------|
-| Channel                      | char[32]                    | Channel name is used for different update states. eg a role can be DEVELOPMENT, PRODUCTION, BETA etc |
+| Channel                      | char[32]                    | Channel name is used for different update states. eg a role can be DEV, PROD, BETA etc |
 | Interval                     | uint                        |                             |
 
 **/devices/updates/\<_Role_\>**
