@@ -6,7 +6,7 @@ The HDP protocol is a JSON based protocol. Each topic represents a JSON object w
 | Field                        | Unit                        | Remarks                     |
 |------------------------------|-----------------------------|-----------------------------|
 | BatteryLevel                 | float 0..100 [%]            |                             |
-| ConnectivityStrength         | float 0..100 [%]            |                             |
+| WifiRssi                     | uint                        | RSSI                        |
 | RunningTime                  | uint [s]                    | Time needs for all processes until it goes back to sleep mode |
 
 
